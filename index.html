@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <!-- Elegant Serif & Sans-Serif Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Music (Replace 'music.mp3' with your audio file) -->
+    <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Music Control Button (Appears after unlocking) -->
+    <button id="music-toggle" class="music-btn hidden" aria-label="Toggle Music">
+        <span id="music-icon">❚❚</span>
+        <span id="music-text">Playing</span>
+    </button>
+
+    <!-- PASSWORD LOCK OVERLAY -->
+    <div id="lock-screen" class="lock-overlay">
+        <div class="lock-card">
+            <div class="wax-seal">♥</div>
+            <h2>Happy Birthday, Pyang! </h2>
+            <p class="hint">Enter the secret password to unlock your letter</p>
+            
+            <form id="password-form">
+                <input 
+                    type="password" 
+                    id="password-input" 
+                    placeholder="Enter password..." 
+                    autocomplete="off" 
+                    required
+                >
+                <button type="submit" id="unlock-btn">Unlock</button>
+            </form>
+            <p id="error-msg" class="error-text">Incorrect password. Try again.</p>
+        </div>
+    </div>
+
+    <!-- MAIN BIRTHDAY CONTENT (Blurred initially) -->
+    <main id="main-content" class="content-wrapper blurred">
+        <div class="letter-container">
+            <header class="letter-header">
+                <p class="subtitle">A DECADE AND 8</p>
+                <h1>Happy 18th Birthday Pyang!</h1>
+                <div class="divider"></div>
+            </header>
+
+           <!-- Photo Collage / Polaroids -->
+            <section class="photo-gallery">
+                <div class="photo-frame rotate-left">
+                    <img src="photo1.jpg" alt="Memory 1">
+                    <span class="caption">Where it all began.</span>
+                </div>
+                <div class="photo-frame rotate-right">
+                    <img src="photo2.jpg" alt="Memory 2">
+                    <span class="caption">Still us, after all this time.</span>
+                </div>
+            </section>
+
+            <!-- Birthday Letter Body -->
+            <section class="message-body">
+                <p>Dearest,</p>
+                <p>
+                    where do I even begin? We've known each other since Grade 1 and sometimes I can't help but look back and feel grateful that I got to grow up with you. From the little girls nga mag luto² atbang sainyong balay to the two of us walking home from school, sharing stories og mga katawa na halos mag sakit na akong tiyan og baba sgeg katawaHAHAHAHAHA  we have so many little memories that may seem ordinary sa uban tao, but will always be special para sa akoa.
+                </p>
+                <p>
+                    As we grow older, things change HUHUHUHU mo uli ta sa balay nga lahi-lahi natag school, lahi-lahi nag routines and are slowly making our own paths. Sauna luto² raman karon uban na mag take og mga exam for college HUHU diba unsa kadali ang panahon. But one thing I'm thankful for is that bisan layo ta continue gihapon ang atong friendship og ang kalayo nato haven't away the friendship we've built through the years.
+                <p>
+                    pyang, I hope you know how much I appreciate you. Salamat kaayo for being one of the people nga mo support gyud saakoa no matter what. Thank you for always making me feel confident, especially during moments when I doubt myself. Naa gyud ka permi everytime need nako og tabang. You may not realize it, but your words and encouragement mean more to me than you know. 
+                </p>
+                <p> Now that you're finally turning 18, hyssyyt murag bag-o paman ta nag celebrate saimong ika 8th birthday and then karon 18 nadayun ka. I hope life gives you more reasons to smile. May you have the courage to pursue everything you've been dreaming of and also atong health I hope atimanon permi hehehehe. I sincerely pray that all your wishes come true, even the ones you keep quietly in your heart and never tell anyone about. May God hear every silent prayer you've been holding on to.
+                </p>
+                <p>And please, never lose the beautiful person that you are pyang. Kong mawala na idk og mag-unsa ko HUHUHU you are one of the reason pa naman why I keep going everyday. I hope you never forget that you deserve the same happiness and encouragement that you always give to the people around you. Og ayaw kaulaw nga mo dool saakoa everytime naakay gusto e share because I am always here like you always do for me.
+                </p>
+                <p>Here's to more years of laughter, random conversations, unforgettable memories and stories that we'll someday look back on and laugh about again. Og mga ka oahan sa kinabuhi HAHAHAHA
+                </p>
+                <p>Happy debut Pyang! I'm so proud of the person you're becoming. No matter how much life changes or where it takes us, I'll always be grateful that our story started way back in Grade 1. Iloveeeyouuuu my forever DANG!🤍</p>
+                <p class="signature">
+                    With all my love,<br>
+                    <span>Jomelyn♡</span>
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
